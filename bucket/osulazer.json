@@ -1,10 +1,10 @@
 {
-    "version": "2026.1117.0-lazer",
+    "version": "2026.1201.0-tachyon",
     "description": "A free-to-win rhythm game. Rhythm is just a click away!",
     "homepage": "https://osu.ppy.sh/",
     "license": "MIT",
-    "url": "https://github.com/ppy/osu/releases/download/2026.1117.0-lazer/osulazer-2026.1117.0-lazer-full.nupkg#/dl.7z",
-    "hash": "e0f0cc9ccf13a72f7220dc0b7252997e9a46b5d9c3509d5903d23b8bc98fa824",
+    "url": "https://github.com/ppy/osu/releases/download/2026.1201.0-tachyon/osulazer-2026.1201.0-tachyon-full.nupkg#/dl.7z",
+    "hash": "e5a8d62327d7ff9014b30ddc73790bf883c79b52f610e3bdfba5a022724a8be4",
     "extract_dir": "lib\\app",
     "pre_install": "Rename-Item -Path $dir/osu!.exe -NewName $dir/osulazer.exe",
     "bin": "osulazer.exe",
