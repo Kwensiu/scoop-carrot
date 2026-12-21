@@ -1,10 +1,10 @@
 {
-    "version": "2026.1219.1-tachyon",
+    "version": "2026.1222.0-tachyon",
     "description": "A free-to-win rhythm game. Rhythm is just a click away!",
     "homepage": "https://osu.ppy.sh/",
     "license": "MIT",
-    "url": "https://github.com/ppy/osu/releases/download/2026.1219.1-tachyon/osulazer-2026.1219.1-tachyon-full.nupkg#/dl.7z",
-    "hash": "db608c01719f14bf5f02c8e38d48736659887ec811388ec04d019c0832845c5c",
+    "url": "https://github.com/ppy/osu/releases/download/2026.1222.0-tachyon/osulazer-2026.1222.0-tachyon-full.nupkg#/dl.7z",
+    "hash": "ac53184424a789b26091d4ca87fc43011604793d92673f89213546045624e0b4",
     "extract_dir": "lib\\app",
     "pre_install": "Rename-Item -Path $dir/osu!.exe -NewName $dir/osulazer.exe",
     "bin": "osulazer.exe",
